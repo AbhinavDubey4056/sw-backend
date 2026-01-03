@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+llama-index
+llama-index-core
+llama-index-llms-llama-cpp
+llama-index-embeddings-huggingface
+llama-cpp-python
+chromadb
+pypdf
+huggingface-hub
+loguru
